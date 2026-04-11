@@ -1,0 +1,31 @@
+{
+  "name": "rising-basketball-academy",
+  "version": "1.0.0",
+  "description": "Rising Basketball Academy - Complete Management System",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install-deps": "npm install && cd client && npm install && cd ../server && npm install",
+    "deploy": "cd client && npm run build && cd .. && vercel --prod"
+  },
+  "keywords": [
+    "basketball",
+    "academy",
+    "management",
+    "react",
+    "nodejs",
+    "postgresql",
+    "vercel"
+  ],
+  "author": "Rising Basketball Academy",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "prisma": "^7.7.0",
+    "concurrently": "^8.2.2"
+  }
+}
